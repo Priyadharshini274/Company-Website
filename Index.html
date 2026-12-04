@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pearl Rock Star Trading Pvt Ltd</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #172536;
+}
+
+/* HEADER */
+
+header {
+    background: #102b46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #d5b66c;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d5b66c;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+    background:
+    linear-gradient(rgba(7,27,47,.85),rgba(7,27,47,.75)),
+    url("https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1800&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 20px 0;
+    line-height: 1.15;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #e0e7ef;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #d5b66c;
+    color: #102b46;
+    padding: 14px 23px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #f0d48d;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 75px 8%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h2 {
+    color: #102b46;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #667085;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about h2 {
+    font-family: Georgia, serif;
+    color: #102b46;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* PRODUCTS */
+
+.products {
+    background: #f5f7fa;
+}
+
+/* AUTOMATIC HORIZONTAL MOVEMENT */
+
+.cards-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.cards-track {
+    display: flex;
+    width: max-content;
+    animation: cardMove 30s linear infinite;
+}
+
+.cards-track:hover {
+    animation-play-state: paused;
+}
+
+.cards-group {
+    display: flex;
+    gap: 25px;
+    padding-right: 25px;
+    flex-shrink: 0;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+    width: 350px;
+    flex-shrink: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #102b46;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #667085;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+@keyframes cardMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* SERVICES */
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service {
+    padding: 28px;
+    background: #f5f7fa;
+    border-radius: 10px;
+}
+
+.service h3 {
+    color: #102b46;
+    margin-bottom: 12px;
+}
+
+.service p {
+    color: #667085;
+    line-height: 1.6;
+}
+
+/* WHY CHOOSE US */
+
+.why {
+    background: #102b46;
+    color: white;
+    text-align: center;
+}
+
+.why h2 {
+    color: #d5b66c;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.why p {
+    line-height: 1.8;
+    color: #d9e1ea;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #f5f7fa;
+}
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 7px;
+}
+
+textarea {
+    height: 120px;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #091d30;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.whatsapp:hover {
+    background: #128C7E;
+    transform: scale(1.1);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px) {
+
+    header {
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about,
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 280px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .full {
+        grid-column: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">
+        PEARL ROCK STAR
+        <span>TRADING PRIVATE LIMITED</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <p>YOUR GLOBAL TRADE PARTNER</p>
+
+        <h1>
+            Connecting Global Markets
+            with Reliable Trade Solutions.
+        </h1>
+
+        <p>
+            Your trusted partner for import, export,
+            global sourcing and trading solutions.
+            We connect buyers and suppliers across markets.
+        </p>
+
+        <a href="#contact" class="btn">Contact Us →</a>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="about">
+
+        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=80"
+             alt="Global logistics">
+
+        <div>
+
+            <h2>About Our Company</h2>
+
+            <p>
+                Pearl Rock Star Trading Private Limited
+                is an India-based trading company focused
+                on connecting buyers and suppliers.
+            </p>
+
+            <p>
+                We provide product sourcing, import and
+                export coordination and business
+                communication support.
+            </p>
+
+            <a href="#contact" class="btn">Know More</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <div class="heading">
+        <h2>Our Products</h2>
+        <p>Explore our product categories.</p>
+    </div>
+
+    <div class="cards-wrapper">
+
+        <div class="cards-track">
+
+            <!-- FIRST GROUP -->
+
+            <div class="cards-group">
+
+                <div class="card">
+                    <img src="Aluminium.jpg" alt="Aluminium Scrap">
+
+                    <div class="card-content">
+                        <h3>Aluminium Scrap</h3>
+                        <p>
+                            Aluminium scrap and related materials.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80"
+                         alt="Rice">
+
+                    <div class="card-content">
+                        <h3>Rice & Agricultural Products</h3>
+                        <p>
+                            Rice and selected agricultural
+                            products for buyers.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=800&q=80"
+                         alt="Pine Wood">
+
+                    <div class="card-content">
+                        <h3>Pine Wood</h3>
+                        <p>
+                            Timber and wood materials for
+                            packaging and industrial needs.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Iron.jpg" alt="Iron Scrap">
+
+                    <div class="card-content">
+                        <h3>Iron Scrap</h3>
+                        <p>
+                            Iron scrap and related materials.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="teak.jpg" alt="Teak Wood">
+
+                    <div class="card-content">
+                        <h3>Teak Wood</h3>
+                        <p>
+                            Teak wood for furniture and
+                            industrial requirements.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- DUPLICATE GROUP FOR CONTINUOUS MOVEMENT -->
+
+            <div class="cards-group" aria-hidden="true">
+
+                <div class="card">
+                    <img src="Aluminium.jpg" alt="Aluminium Scrap">
+
+                    <div class="card-content">
+                        <h3>Aluminium Scrap</h3>
+                        <p>
+                            Aluminium scrap and related materials.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80"
+                         alt="Rice">
+
+                    <div class="card-content">
+                        <h3>Rice & Agricultural Products</h3>
+                        <p>
+                            Rice and selected agricultural
+                            products for buyers.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=800&q=80"
+                         alt="Pine Wood">
+
+                    <div class="card-content">
+                        <h3>Pine Wood</h3>
+                        <p>
+                            Timber and wood materials for
+                            packaging and industrial needs.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Iron.jpg" alt="Iron Scrap">
+
+                    <div class="card-content">
+                        <h3>Iron Scrap</h3>
+                        <p>
+                            Iron scrap and related materials.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="teak.jpg" alt="Teak Wood">
+
+                    <div class="card-content">
+                        <h3>Teak Wood</h3>
+                        <p>
+                            Teak wood for furniture and
+                            industrial requirements.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+    <div class="heading">
+        <h2>Our Services</h2>
+        <p>Reliable support for your business requirements.</p>
+    </div>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>Global Sourcing</h3>
+            <p>
+                Finding suitable suppliers for your product requirements.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Import & Export</h3>
+            <p>
+                Trade communication and import-export coordination.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Buyer-Supplier Connection</h3>
+            <p>
+                Connecting buyers and suppliers for business opportunities.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Product Enquiry</h3>
+            <p>
+                Product specifications, pricing and availability coordination.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Logistics Support</h3>
+            <p>
+                Shipment and destination coordination support.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Business Communication</h3>
+            <p>
+                Professional communication throughout the trade process.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why">
+
+    <h2>Why Choose Us?</h2>
+
+    <p>
+        Reliable Business Coordination<br>
+        Global Trade Connections<br>
+        Professional Communication<br>
+        Customer-Focused Solutions
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="heading">
+        <h2>Contact Us</h2>
+        <p>Let's discuss your business requirements.</p>
+    </div>
+
+    <div class="contact-box">
+
+        <form id="enquiryForm">
+
+            <label>
+                Your Name
+                <input type="text" name="name"
+                       placeholder="Enter your name" required>
+            </label>
+
+            <label>
+                Company Name
+                <input type="text" name="company"
+                       placeholder="Company name">
+            </label>
+
+            <label>
+                Email
+                <input type="email" name="email"
+                       placeholder="Email address">
+            </label>
+
+            <label>
+                Country
+                <input type="text" name="country"
+                       placeholder="Your country">
+            </label>
+
+            <label>
+                Product Required
+                <select name="product">
+                    <option value="">Select Product</option>
+                    <option>Aluminium Scrap</option>
+                    <option>Iron Scrap</option>
+                    <option>Rice</option>
+                    <option>Pine Wood</option>
+                    <option>Teak Wood</option>
+                    <option>Other Products</option>
+                </select>
+            </label>
+
+            <label>
+                Quantity
+                <input type="text" name="quantity"
+                       placeholder="Required quantity">
+            </label>
+
+            <label class="full">
+                Message
+                <textarea name="message"
+                          placeholder="Enter your requirements"
+                          required></textarea>
+            </label>
+
+            <button type="submit" class="btn full">
+                Send Enquiry on WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>PEARL ROCK STAR TRADING PRIVATE LIMITED</h3>
+
+    <p>
+        Connecting Global Markets with Reliable Trade Solutions.
+    </p>
+
+    <p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a class="whatsapp" id="whatsappButton"
+   href="#" aria-label="WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// WhatsApp number
+
+const WHATSAPP_NUMBER = "919790714293";
+
+function sendWhatsApp(message) {
+
+    if (WHATSAPP_NUMBER.includes("X")) {
+        alert("Please add your WhatsApp number.");
+        return;
+    }
+
+    const url = "https://wa.me/" + WHATSAPP_NUMBER +
+                "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+
+// Floating WhatsApp button
+
+document.getElementById("whatsappButton")
+.addEventListener("click", function(e) {
+
+    e.preventDefault();
+
+    sendWhatsApp(
+        "Hello, I would like to know more about your company."
+    );
+
+});
+
+// Enquiry form
+
+document.getElementById("enquiryForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const form = new FormData(this);
+
+    const message =
+`Hello Pearl Rock Star Trading Private Limited,
+
+I would like to make a business enquiry.
+
+Name: ${form.get("name")}
+Company: ${form.get("company")}
+Email: ${form.get("email")}
+Country: ${form.get("country")}
+Product: ${form.get("product")}
+Quantity: ${form.get("quantity")}
+
+Requirement:
+${form.get("message")}`;
+
+    sendWhatsApp(message);
+
+});
+
+</script>
+
+</body>
+</html>
