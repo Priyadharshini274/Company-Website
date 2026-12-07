@@ -25,7 +25,7 @@ document.getElementById("whatsappButton")
     e.preventDefault();
 
     sendWhatsApp(
-        "Hello, I would like to know more about Pearl Rock Star Trading Private Limited."
+        "Hello, I would like to know more about Pearl Rock Star Trading (OPC) Private Limited."
     );
 });
 
@@ -37,8 +37,8 @@ document.getElementById("enquiryForm")
 
     const form = new FormData(this);
 
-    const message = `
-Hello Pearl Rock Star Trading Private Limited,
+    const message = 
+    `Hello Pearl Rock Star Trading (OPC) Private Limited,
 
 I would like to make a business enquiry.
 
