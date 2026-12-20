@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -329,6 +328,77 @@
 </section>
 
 
+<!-- OUR WORKS -->
+
+<section class="works" id="works">
+
+    <div class="heading">
+
+        <h2>Our Works</h2>
+
+        <p>A glimpse of our recent trade and sourcing work.</p>
+
+    </div>
+
+    <div class="works-slider">
+
+        <button class="works-btn works-prev" id="worksPrev" aria-label="Previous">&#10094;</button>
+
+        <div class="works-track" id="worksTrack">
+
+            <div class="work-item">
+                <img src="image 1.jpeg" alt="Our Work 1" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 2.jpeg" alt="Our Work 2" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 3.jpeg" alt="Our Work 3" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 4.jpeg" alt="Our Work 4" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 5.jpeg" alt="Our Work 5" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 6.jpeg" alt="Our Work 6" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 7.jpeg" alt="Our Work 7" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 8.jpeg" alt="Our Work 8" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 9.jpeg" alt="Our Work 9" loading="lazy">
+            </div>
+
+            <div class="work-item">
+                <img src="image 10.jpeg" alt="Our Work 10" loading="lazy">
+            </div>
+
+             <div class="work-item">
+                <img src="image 11.jpeg" alt="Our Work 11" loading="lazy">
+            </div>
+
+        </div>
+
+        <button class="works-btn works-next" id="worksNext" aria-label="Next">&#10095;</button>
+
+    </div>
+
+</section>
+
+
 <!-- SERVICES -->
 
 <section id="services">
@@ -546,6 +616,11 @@
         Connecting Global Markets with Reliable Trade Solutions.
     </p>
 
+    <p class="footer-links">
+        <a href="https://www.instagram.com/pearl_rock_star_trading/" target="_blank" rel="noopener" aria-label="Instagram">📸 Instagram</a>
+        <a href="https://pearlrockstartrading.vercel.app/" target="_blank" rel="noopener" aria-label="Website">🌐 Website</a>
+    </p>
+
     <p>
         © 2026 All Rights Reserved.
     </p>
@@ -582,6 +657,25 @@ duplicateCards.removeAttribute("id");
 duplicateCards.setAttribute("aria-hidden", "true");
 
 cardsTrack.appendChild(duplicateCards);
+
+
+// OUR WORKS SLIDER BUTTONS
+
+const worksTrack = document.getElementById("worksTrack");
+
+function scrollWorks(direction) {
+
+    const step = worksTrack.clientWidth * 0.8;
+
+    worksTrack.scrollBy({ left: direction * step, behavior: "smooth" });
+
+}
+
+document.getElementById("worksPrev")
+.addEventListener("click", function() { scrollWorks(-1); });
+
+document.getElementById("worksNext")
+.addEventListener("click", function() { scrollWorks(1); });
 
 
 // WHATSAPP NUMBER

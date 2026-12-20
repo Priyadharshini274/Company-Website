@@ -1,4 +1,3 @@
-
 /* GENERAL */
 
 * {
@@ -433,7 +432,119 @@ footer {
 }
 
 
+/* OUR WORKS */
+
+.works {
+    background: #ffffff;
+}
+
+.works-slider {
+    position: relative;
+}
+
+.works-track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding: 5px 2px 18px;
+}
+
+.works-track::-webkit-scrollbar {
+    height: 8px;
+}
+
+.works-track::-webkit-scrollbar-track {
+    background: #eef1f5;
+    border-radius: 10px;
+}
+
+.works-track::-webkit-scrollbar-thumb {
+    background: #d5b66c;
+    border-radius: 10px;
+}
+
+.work-item {
+    flex: 0 0 320px;
+    height: 240px;
+    border-radius: 10px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    box-shadow: 0 5px 20px #00000015;
+    background: #f5f7fa;
+}
+
+.work-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.work-item:hover img {
+    transform: scale(1.06);
+}
+
+.works-btn {
+    position: absolute;
+    top: calc(50% - 18px);
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: #d5b66c;
+    color: #102b46;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.works-btn:hover {
+    background: #f0d48d;
+}
+
+.works-prev {
+    left: -14px;
+}
+
+.works-next {
+    right: -14px;
+}
+
+
+/* FOOTER LINKS */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin: 8px 0;
+}
+
+.footer-links a {
+    color: #d5b66c;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f0d48d;
+    text-decoration: underline;
+}
+
+
 /* WHATSAPP BUTTON */
+
 
 .whatsapp {
     position: fixed;
@@ -552,6 +663,15 @@ footer {
         padding: 20px;
     }
 
+    .work-item {
+        flex: 0 0 240px;
+        height: 190px;
+    }
+
+    .works-btn {
+        display: none;
+    }
+
     .whatsapp {
         width: 55px;
         height: 55px;
@@ -588,6 +708,10 @@ footer {
 
     .cards-track {
         animation: none;
+    }
+
+    .works-track {
+        scroll-behavior: auto;
     }
 
 }
