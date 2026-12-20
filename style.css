@@ -346,6 +346,34 @@ section {
 }
 
 
+/* SERVICE SMALL IMAGES */
+
+.service-thumb {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 18px;
+    background: #102b46;
+    color: #d5b66c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+}
+
+.service-thumb img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
 /* WHY CHOOSE US */
 
 .why {
